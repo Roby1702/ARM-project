@@ -10,8 +10,8 @@ The player challenges a bot, and the whole game runs **bare-metal**: no operatin
  
 Developed for a university course at the University of Naples Parthenope.
  
-<!-- Screenshot: upload the image to the repository and remove the comment marks from the next line -->
-<!-- ![Gameplay on CPUlator](screenshot.png) -->
+<img width="619" height="821" alt="image" src="https://github.com/user-attachments/assets/99aa4d5a-84d4-49e7-908c-2124628dec26" />
+
  
 ## ✨ Features
  
@@ -24,8 +24,7 @@ Developed for a university course at the University of Naples Parthenope.
 1. Choose your move with a slide switch: **SW0** = 🪨 rock, **SW1** = 📄 paper, **SW2** = ✂️ scissors.
 2. Press **KEY0** to confirm.
 3. The bot picks its move. **HEX0** and **HEX1** show the two moves, **HEX2** and **HEX3** show the score.
-4. Press **KEY1** to play the next round, or **KEY2** to reset the game.
-5. The first player to reach **3 points** wins the match 🏆. Total wins are shown on the VGA screen.
+4. Press **KEY1** to play the next round, **KEY2** to reset the game, or **KEY3** to start a new game after the final result.5. The first player to reach **3 points** wins the match 🏆. Total wins are shown on the VGA screen.
 ## 🤖 How the bot chooses its move
  
 The program reads the Private Timer and keeps only the lowest 4 bits (values 0–15):
